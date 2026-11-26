@@ -1,0 +1,14 @@
+# Weights live on Hugging Face (files exceed GitHub's 100 MB limit)
+*.safetensors
+*.pt
+*.pth
+*.npz
+# GLENDA data must be downloaded from its official source (CC BY-NC 4.0), not redistributed here
+GLENDA*/
+*.zip
+data/
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
