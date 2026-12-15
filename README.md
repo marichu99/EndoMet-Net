@@ -3,7 +3,7 @@
 **Detecting endometriosis in laparoscopic video frames, evaluated on new patients.**
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/marichu99/EndoMet-Net/blob/main/notebooks/EndoMet-Net_training_and_evaluation.ipynb)
-[![Model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Model-EndoMet--Net-yellow)](https://huggingface.co/Marichu99/EndoMet-Net)
+[![Model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Model-EndoMet--Net-yellow)](https://huggingface.co/MABERAMABERA/EndoMet-Net)
 
 > **Research use only.** EndoMet-Net is not a medical device and must not be used for clinical decisions.
 
@@ -59,11 +59,11 @@ and the uterus class has only about 6 patients.
 ## Use the model
 
 The weights (three files of about 111 MB) are hosted on
-[Hugging Face](https://huggingface.co/Marichu99/EndoMet-Net) because they exceed GitHub's file-size limit.
+[Hugging Face](https://huggingface.co/MABERAMABERA/EndoMet-Net) because they exceed GitHub's file-size limit.
 
 ```bash
 pip install -r requirements.txt
-python -c "from huggingface_hub import snapshot_download; print(snapshot_download('Marichu99/EndoMet-Net'))"
+python -c "from huggingface_hub import snapshot_download; print(snapshot_download('MABERAMABERA/EndoMet-Net'))"
 # prints the download folder, e.g. ~/.cache/huggingface/hub/.../snapshots/<hash>
 python <download-folder>/inference.py path/to/frame.jpg
 ```
